@@ -35,6 +35,7 @@ public class Lab6P1_GermanFigueroa {
                     System.out.println("Ingrese nivel de dificultad: ");
                     System.out.println("1. Facil");
                     System.out.println("2. Dificil");
+                    System.out.println("Ingrese una opcion");
                     break;
                     
                 case 2:
@@ -48,7 +49,7 @@ public class Lab6P1_GermanFigueroa {
                     System.out.println("Turing");
                     
                     System.out.println("Ingrese el tamaño del arreglo: ");
-                    inttamaño = entrada.nextInt();
+                    tamaño = entrada.nextInt();
                     
                 case 0:
                     System.out.println("Saliendo del programa");
@@ -103,8 +104,7 @@ public class Lab6P1_GermanFigueroa {
                     System.out.print(secreta);
                     if(posEncontro != -1){
                         System.out.println(letra + "la letra esta en la cadena");
-                        for(int i = 0; secreta.length(); i++ ){
-                            System.out.println("");
+                        for(int i = 0; i < secreta.length(); i++ ){
                             if(letra == secreta.charAt(i)){
                                 cadenaTemporal += letra; 
                             }else{
@@ -119,11 +119,15 @@ public class Lab6P1_GermanFigueroa {
                         vidas--;
                     }
                 }
-                if()
+                if(vidas == 0){
+                    System.out.println("Perdio, se le acabaron las vidas");
+                }
             }
             
         }
     }
+    
+    
     public static void EjercicioVector(int tamaño){
         SecureRandom random = new SecureRandom();
         int [] arreglo = new int[tamaño];
@@ -131,11 +135,9 @@ public class Lab6P1_GermanFigueroa {
         for(int i = 0; i < arreglo.length; i++){
             int r = random.nextInt(tamaño);
         }
-        
+        int valorActual = 0;
         for(int i = 0; i < arreglo.length; i++){
-            int valorActual = arreglo[i];
-            System.out.println(i + ") " + valorActual);
-            System.out.println(valorActual);
+            valorActual = valorActual+arreglo[i];
         }
     }
     public static String EjercicioTuring(){
